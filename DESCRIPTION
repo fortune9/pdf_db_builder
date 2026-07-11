@@ -1,8 +1,8 @@
 Package: pdf.db.builder
 Title: Build and Search a Local Database of PDF Paper Metadata
-Version: 0.1.0
+Version: 0.2.0
 Authors@R:
-    person("Zhenguo", "Zhang", , "zhzhang@exactsciences.com", role = c("aut", "cre"))
+    person("Zhenguo", "Zhang", , "zhangz.sci@gmail.com", role = c("aut", "cre"))
 Description: Extracts bibliographic metadata (title, authors, year, abstract,
     journal, DOI) from a folder of research-paper PDFs using a local GROBID
     service and stores it in a SQLite database with a full-text search index.

@@ -95,6 +95,9 @@ system's default viewer.
   FTS5 index `papers_fts` is kept in sync by triggers.
 - **R package** — `pdfdb_connect()`, `search_papers()` / `list_all()`,
   `open_pdf()`, `build_database()` / `grobid_alive()`, and `run_app()`.
+    Check the reference
+    [here](https://fortune9.github.io/pdf_db_builder/reference/index.html)
+    for details.
 
 ## Development
 
