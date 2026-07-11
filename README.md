@@ -4,7 +4,7 @@ Build a searchable local database of your research-paper PDFs.
 
 `pdf.db.builder` extracts bibliographic metadata — **title, authors, year,
 abstract, journal, DOI** — from a folder of PDFs using a local
-[GROBID](https://github.com/kermitt2/grobid) service, stores it in a **SQLite**
+[GROBID](https://github.com/grobidOrg/grobid) service, stores it in a **SQLite**
 database with a **full-text (FTS5)** index, and ships a **Shiny app** to search
 the papers and open the underlying PDF in your default viewer.
 
@@ -22,8 +22,11 @@ PDFs ──► GROBID (grobid-client-python, JSON output) ──► SQLite + FTS
 ## 1. Start GROBID
 
 ```bash
-docker run --rm -p 8070:8070 lfoppiano/grobid:0.8.1
+docker run --rm -p 8070:8070 grobid/grobid:0.9.0-crf
+# or docker run --rm -p 8070:8070 grobid/grobid:0.9.0-full for full model (slower, more accurate)
 ```
+
+Check dockerhub for the latest GROBID images: <https://hub.docker.com/r/grobid/grobid/tags>.
 
 Check it from R:
 
@@ -34,12 +37,16 @@ pdf.db.builder::grobid_alive("http://localhost:8070")  # TRUE when ready
 ## 2. Install the package and Python deps
 
 ```r
-# install.packages(c("DBI", "RSQLite", "shiny", "DT"))
-# install.packages("devtools"); devtools::install_local("pdf.db.builder")
+install.packages(c("DBI", "RSQLite", "shiny", "DT"))
+install.packages("devtools")
+devtools::install_github("fortune9/pdf.db.builder")
+# get the python deps (grobid-client-python) for the bundled script
+system.file("python/requirements.txt", package="pdf.db.builder")
 ```
 
 ```bash
-pip install -r inst/python/requirements.txt
+# then install the python deps in your environment
+pip install -r /path/to/R/library/pdf.db.builder/inst/python/requirements.txt
 ```
 
 ## 3. Build the database
