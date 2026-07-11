@@ -99,6 +99,11 @@ system's default viewer.
     [here](https://fortune9.github.io/pdf_db_builder/reference/index.html)
     for details.
 
+## Documentation
+
+One can read the full documentation at
+<https://fortune9.github.io/pdf_db_builder/>.
+
 ## Development
 
 ```r
