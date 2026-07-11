@@ -22,7 +22,7 @@
 
     <a class="navbar-brand me-2" href="index.html">pdf.db.builder</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.2.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -121,7 +121,7 @@
 <li>
 <strong><code>inst/python/grobid_ingest.py</code></strong> — Step A converts PDFs to JSON with <code>grobid-client-python</code> (<code>processHeaderDocument</code>, <code>json_output=True</code>); Step B parses each JSON <code>biblio</code> block and upserts a row into the <code>papers</code> table. The FTS5 index <code>papers_fts</code> is kept in sync by triggers.</li>
 <li>
-<strong>R package</strong> — <code><a href="reference/pdfdb_connect.html">pdfdb_connect()</a></code>, <code><a href="reference/search_papers.html">search_papers()</a></code> / <code><a href="reference/list_all.html">list_all()</a></code>, <code><a href="reference/open_pdf.html">open_pdf()</a></code>, <code><a href="reference/build_database.html">build_database()</a></code> / <code><a href="reference/grobid_alive.html">grobid_alive()</a></code>, and <code><a href="reference/run_app.html">run_app()</a></code>.</li>
+<strong>R package</strong> — <code><a href="reference/pdfdb_connect.html">pdfdb_connect()</a></code>, <code><a href="reference/search_papers.html">search_papers()</a></code> / <code><a href="reference/list_all.html">list_all()</a></code>, <code><a href="reference/open_pdf.html">open_pdf()</a></code>, <code><a href="reference/build_database.html">build_database()</a></code> / <code><a href="reference/grobid_alive.html">grobid_alive()</a></code>, and <code><a href="reference/run_app.html">run_app()</a></code>. Check the reference <a href="https://fortune9.github.io/pdf_db_builder/reference/index.html" class="external-link">here</a> for details.</li>
 </ul>
 </div>
 <div class="section level2">

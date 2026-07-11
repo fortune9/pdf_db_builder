@@ -107,7 +107,9 @@ in your system’s default viewer.
   [`open_pdf()`](reference/open_pdf.md),
   [`build_database()`](reference/build_database.md) /
   [`grobid_alive()`](reference/grobid_alive.md), and
-  [`run_app()`](reference/run_app.md).
+  [`run_app()`](reference/run_app.md). Check the reference
+  [here](https://fortune9.github.io/pdf_db_builder/reference/index.html)
+  for details.
 
 ## Development
 
