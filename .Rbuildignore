@@ -2,3 +2,7 @@
 ^\.Rproj\.user$
 ^vibe_coding$
 ^LICENSE\.md$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.github$
