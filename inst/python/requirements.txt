@@ -1,0 +1,6 @@
+# PDF -> metadata ingestion for pdf.db.builder
+# grobid-client-python pulls in `requests` and `dateparser`, and provides the
+# TEI->JSON converter used with json_output=True. We read the JSON with the
+# stdlib `json` module and write to SQLite via the stdlib `sqlite3` module,
+# so no XML parser (lxml) is required.
+grobid-client-python>=0.0.9

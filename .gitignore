@@ -47,3 +47,13 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# pdf.db.builder artifacts
+*.db
+*.sqlite
+grobid_out/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

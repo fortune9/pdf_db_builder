@@ -1,12 +1,26 @@
 Package: pdf.db.builder
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
-Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"),
-           comment = c(ORCID = "YOUR-ORCID-ID"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+Title: Build and Search a Local Database of PDF Paper Metadata
+Version: 0.1.0
+Authors@R:
+    person("Zhenguo", "Zhang", , "zhzhang@exactsciences.com", role = c("aut", "cre"))
+Description: Extracts bibliographic metadata (title, authors, year, abstract,
+    journal, DOI) from a folder of research-paper PDFs using a local GROBID
+    service and stores it in a SQLite database with a full-text search index.
+    Provides a Shiny app to search the database, preview abstracts, and open
+    the underlying PDF files. PDF-to-metadata extraction is performed by an
+    accompanying Python script (see 'inst/python') built on
+    'grobid-client-python'.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.2.3
+Imports:
+    DBI,
+    RSQLite,
+    shiny,
+    DT
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+SystemRequirements: A running GROBID server; Python 3 with grobid-client-python
+    (for building the database)
