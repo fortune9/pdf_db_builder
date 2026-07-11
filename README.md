@@ -104,6 +104,10 @@ devtools::test()       # run the testthat suite
 devtools::check()      # R CMD check
 ```
 
+## Authors
+
+- Zhenguo Zhang <zhangz.sci@gmail.com>: creator, maintainer
+
 ## License
 
 MIT © 2026 Zhenguo Zhang
